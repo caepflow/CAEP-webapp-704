@@ -1,0 +1,20 @@
+id: 4869df9a-729c-4363-8145-b8b5a10aefbd
+type: data
+annotations:
+- namespace: c4modeler
+  name: position
+  value:
+    72ce447b-50bd-4e3b-8f10-c4d372ac0ed3:
+      x: 421.5
+      'y': 422
+name: EmployeeEntityContainer
+description: Employees
+children:
+- id: 206a9df7-915a-4f09-9723-b6a8f441f629
+  type: entity
+- id: 5fa38a91-a2d2-4bae-b749-3043e97cd579
+  type: entity
+- id: bf9b197d-7550-461d-a00b-bae4197f39c8
+  type: entity
+- id: d67a4d47-c987-407a-aa30-81a55a3e3665
+  type: entity

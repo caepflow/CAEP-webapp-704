@@ -1,0 +1,18 @@
+id: 815c6a58-b800-49be-84b3-45b08d8a8c6a
+type: domain
+interactions:
+- targetId: 4b1f2cd4-7a52-4b08-ba7f-9b0201f4b19a
+  type: scenario
+  level: component
+- targetId: 72ce447b-50bd-4e3b-8f10-c4d372ac0ed3
+  type: service
+  level: component
+annotations:
+- namespace: c4modeler
+  name: position
+  value:
+    464b8346-cbf7-4adc-be80-0068cbbe535f:
+      x: 491.75
+      'y': 422
+name: EmployeeManagement
+description: Management of the employee

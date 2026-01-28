@@ -1,0 +1,15 @@
+id: 1c2c53ac-990d-4183-ae5e-598c22b087cf
+type: state
+annotations:
+- namespace: c4modeler
+  name: position
+  value:
+    417a6e43-b670-41df-943d-865882ceafc8:
+      x: 87.5
+      'y': 20
+name: start
+description: Description for new-state
+start: true
+transitions:
+- target: fb7f35fd-0cd2-451c-822d-f430498ceafd
+  name: product-dashboard

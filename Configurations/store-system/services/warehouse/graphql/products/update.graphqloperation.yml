@@ -1,0 +1,25 @@
+id: e3df29fb-dddd-407f-8461-5aac1104ba21
+type: graphql-operation
+annotations:
+- namespace: c4modeler
+  name: position
+  value:
+    ac4b375e-7622-4797-b22e-eda2981e315e:
+      x: 445.3861327152232
+      'y': 146.17224945521332
+name: update
+description: Description for newOperation
+parameters:
+- description: New Parameter
+  annotations: []
+  name: result
+  direction: out
+  type: Product
+  isOptional: true
+- description: New Parameter
+  annotations: []
+  name: product
+  direction: in
+  type: Product
+  isOptional: false
+method: graphql_mutation

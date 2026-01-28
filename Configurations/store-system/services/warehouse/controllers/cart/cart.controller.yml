@@ -1,0 +1,20 @@
+id: be3289bb-c8b1-40fd-8827-255ff716a3c5
+type: controller
+interactions:
+- targetId: 30902899-c72e-4bdb-b6b7-566aed63c571
+  type: contracts
+  level: component
+annotations:
+- namespace: c4modeler
+  name: position
+  value:
+    02130aaa-feed-4ead-8172-5c41399cf3ca:
+      x: 702.5
+      'y': 125.5
+version: 1
+name: Cart
+description: Description for NewController
+namespace: Selling
+children:
+- id: 4f03576a-f675-4b3d-9756-c0bc97ecb590
+  type: operation

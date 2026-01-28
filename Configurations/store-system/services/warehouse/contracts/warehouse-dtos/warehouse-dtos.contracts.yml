@@ -1,0 +1,17 @@
+id: 30902899-c72e-4bdb-b6b7-566aed63c571
+type: contracts
+annotations:
+- namespace: c4modeler
+  name: position
+  value:
+    02130aaa-feed-4ead-8172-5c41399cf3ca:
+      x: 702.5
+      'y': 422
+name: WarehouseDtos
+description: Description for NewContracts
+namespace: Products
+children:
+- id: c5831a78-45be-438d-9486-36f432132385
+  type: dto
+- id: 597f7e9b-0d8e-4880-a4d2-85c38360e1d1
+  type: dto

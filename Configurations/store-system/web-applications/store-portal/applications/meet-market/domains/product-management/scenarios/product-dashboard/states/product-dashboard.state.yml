@@ -1,0 +1,16 @@
+id: fb7f35fd-0cd2-451c-822d-f430498ceafd
+type: state
+annotations:
+- namespace: c4modeler
+  name: position
+  value:
+    417a6e43-b670-41df-943d-865882ceafc8:
+      x: 87.5
+      'y': 175
+name: product-dashboard
+description: Description for new-state
+transitions:
+- target: efda03a1-6207-4d52-87d2-3c64be9b9bcd
+  name: product-detail
+- target: 13c01ace-48c5-4bd5-b2dd-851d0d983f62
+  name: upsert-product

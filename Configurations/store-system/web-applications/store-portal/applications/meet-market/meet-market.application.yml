@@ -1,0 +1,28 @@
+id: 896d8588-6ffe-4782-82d0-37d9bc518412
+type: application
+interactions:
+- targetId: 815c6a58-b800-49be-84b3-45b08d8a8c6a
+  type: domain
+  level: component
+- targetId: 3fb76a6f-dedd-46a1-8b68-3cd5080ae2bb
+  type: service
+  level: component
+- targetId: e95a1b92-d1e7-4cf1-93e4-986a5c48644c
+  type: domain
+  level: component
+- targetId: d286027c-1f3b-4e99-bead-41f63199d527
+  type: domain
+  level: component
+- targetId: 69a30919-03b0-4d63-b460-ea904d4ecfd2
+  type: models
+  level: component
+annotations:
+- namespace: c4modeler
+  name: position
+  value:
+    464b8346-cbf7-4adc-be80-0068cbbe535f:
+      x: 491.75
+      'y': 125.5
+name: MeetMarket
+baseApiUrl: app/meetmarket
+description: MeetMarket shopping portal

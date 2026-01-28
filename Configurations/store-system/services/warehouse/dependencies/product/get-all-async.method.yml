@@ -1,0 +1,18 @@
+id: a776b572-36dc-4bf4-9877-889a5c6042b5
+type: method
+annotations:
+- namespace: c4modeler
+  name: position
+  value:
+    b660ebe2-1c0e-497b-b9f7-bfc6858d1747:
+      x: 137.5
+      'y': 95.5
+mode: async
+name: getAllAsync
+description: Description for NewMethod
+parameters:
+- type: Product
+  description: New Method Parameter
+  name: products
+  direction: retval
+  isArray: true

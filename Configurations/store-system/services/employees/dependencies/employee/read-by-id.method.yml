@@ -1,0 +1,21 @@
+id: 0f59ab1e-7d0c-435a-ae1c-e8c1aca3bff4
+type: method
+annotations:
+- namespace: c4modeler
+  name: position
+  value:
+    24856bef-1e0e-4096-93e9-3eddb80aafe2:
+      x: 845.6799281815183
+      'y': 410.4306853808417
+mode: async
+name: readById
+description: Description for NewMethod
+parameters:
+- type: uuid
+  description: New Method Parameter
+  name: id
+  direction: in
+- type: Employee
+  description: New Method Parameter
+  name: employee
+  direction: retval

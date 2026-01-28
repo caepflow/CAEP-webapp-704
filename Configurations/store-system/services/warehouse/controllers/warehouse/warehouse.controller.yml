@@ -1,0 +1,23 @@
+id: ff0cb484-9125-4204-8bfc-53c75d058b9e
+type: controller
+interactions:
+- targetId: 30902899-c72e-4bdb-b6b7-566aed63c571
+  type: contracts
+  level: component
+annotations:
+- namespace: c4modeler
+  name: position
+  value:
+    02130aaa-feed-4ead-8172-5c41399cf3ca:
+      x: 421.5
+      'y': 125.5
+version: 1
+name: Warehouse
+description: Description for NewController
+children:
+- id: 39182635-e897-40ac-b043-0ef5d7f9f491
+  type: operation
+- id: 395653a7-34b0-48a8-8209-64b4d7c49a3c
+  type: operation
+- id: 828c86b9-153c-41a2-b380-3224111b1b83
+  type: operation

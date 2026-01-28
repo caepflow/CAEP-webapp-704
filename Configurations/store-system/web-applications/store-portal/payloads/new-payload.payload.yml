@@ -1,0 +1,35 @@
+id: d5ec1547-0e75-421a-9afd-61eede05dc4a
+type: payload
+annotations:
+- namespace: c4modeler
+  name: position
+  value:
+    464b8346-cbf7-4adc-be80-0068cbbe535f:
+      x: 726.8102929343358
+      'y': 1129.0062373002352
+name: NewPayload
+description: Description for NewPayload
+fields:
+- name: productName
+  type: string
+  description: Name of the product
+- name: productPrice
+  type: decimal
+  description: Price of the product
+- name: inStock
+  type: boolean
+  description: Availability of the product
+- name: product
+  type: Product
+  description: ProductDto
+  container:
+    type: scenario
+    service: Warehouse
+- name: location
+  type: Location
+  description: Location
+- name: tags
+  type: string
+  isArray: true
+  isOptional: true
+  description: Tags associated with the product

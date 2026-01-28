@@ -1,0 +1,19 @@
+id: 68eccb1c-09ab-41d8-b096-b9e39c0b13a1
+type: operation
+annotations:
+- namespace: c4modeler
+  name: position
+  value:
+    683fc43d-c032-409f-bec4-2599e3315224:
+      x: 512.5
+      'y': 136
+name: getEmployees
+description: Description for newOperation
+method: http_get
+parameters:
+- type: Employee
+  description: New Parameter
+  annotations: []
+  name: employees
+  direction: out
+  isArray: true

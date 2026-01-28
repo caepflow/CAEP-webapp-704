@@ -1,0 +1,23 @@
+id: 24856bef-1e0e-4096-93e9-3eddb80aafe2
+type: dependency
+interactions:
+- targetId: 14f78814-7170-459c-86a2-9552dc284b97
+  type: contracts
+  level: component
+annotations:
+- namespace: c4modeler
+  name: position
+  value:
+    72ce447b-50bd-4e3b-8f10-c4d372ac0ed3:
+      x: 913.25
+      'y': 125.5
+lifetime: Scoped
+name: Employee
+description: Description for NewDependency
+children:
+- id: ed7d98b4-e7bf-49ae-a7cf-e3a096db56f8
+  type: method
+- id: 0f59ab1e-7d0c-435a-ae1c-e8c1aca3bff4
+  type: method
+- id: 7b251b0d-4f7b-41a2-a4c6-97a56d579c64
+  type: method

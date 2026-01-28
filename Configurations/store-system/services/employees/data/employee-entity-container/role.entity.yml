@@ -1,0 +1,22 @@
+id: 5fa38a91-a2d2-4bae-b749-3043e97cd579
+type: entity
+annotations:
+- namespace: c4modeler
+  name: position
+  value:
+    4869df9a-729c-4363-8145-b8b5a10aefbd:
+      x: 681.25
+      'y': 129.5
+entityType: enum
+name: Role
+description: Description for NewEntity
+enumeratorList:
+- description: New Enum Identifier
+  annotations: []
+  name: Admin
+- description: New Enum Identifier
+  annotations: []
+  name: Intern
+- description: New Enum Identifier
+  annotations: []
+  name: Collaborator

@@ -1,0 +1,23 @@
+id: 6ee5f176-c39c-44d0-8c14-33e25ea265ff
+type: operation
+annotations:
+- namespace: c4modeler
+  name: position
+  value:
+    683fc43d-c032-409f-bec4-2599e3315224:
+      x: 137.5
+      'y': 136
+name: upsertEmployee
+description: Upsert un employee
+method: http_post
+parameters:
+- type: Employee
+  description: New Parameter
+  annotations: []
+  name: employee
+  direction: inout
+- type: boolean
+  description: New Parameter
+  annotations: []
+  name: result
+  direction: out

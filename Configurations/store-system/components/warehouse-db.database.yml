@@ -1,0 +1,15 @@
+id: 387adca7-506a-4401-affa-acd6e700983c
+type: database
+annotations:
+- namespace: c4modeler
+  name: position
+  value:
+    4d66abff-294c-411c-b626-633c279a46a3:
+      x: 702.5
+      'y': 926
+    02130aaa-feed-4ead-8172-5c41399cf3ca:
+      x: 1545.5
+      'y': 125.5
+name: WarehouseDb
+description: Description for NewDatabase
+provider: sqlserver

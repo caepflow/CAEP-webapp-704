@@ -1,0 +1,15 @@
+id: 8e53b8b7-c253-4b9d-a24c-05b07360b013
+type: database
+annotations:
+- namespace: c4modeler
+  name: position
+  value:
+    4d66abff-294c-411c-b626-633c279a46a3:
+      x: 421.5
+      'y': 926
+    72ce447b-50bd-4e3b-8f10-c4d372ac0ed3:
+      x: 1475.25
+      'y': 125.5
+name: EmployeesDb
+description: Description for NewDatabase
+provider: sqlserver

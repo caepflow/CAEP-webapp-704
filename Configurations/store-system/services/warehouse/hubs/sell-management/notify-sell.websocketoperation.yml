@@ -1,0 +1,28 @@
+id: f0568544-379c-4859-82bb-b22552430d14
+type: web-socket-operation
+annotations:
+- namespace: c4modeler
+  name: position
+  value:
+    dfb7374a-113d-40b7-9536-c502ccd2ea79:
+      x: 551.0626276378489
+      'y': 205.08475153165418
+name: notifySell
+method: websocket_subscription
+description: Description for newOperation
+parameters:
+- type: string
+  description: New Parameter
+  direction: out
+  annotations: []
+  name: title
+- type: string
+  description: New Parameter
+  direction: out
+  annotations: []
+  name: message
+- type: integer
+  description: New Parameter
+  direction: out
+  annotations: []
+  name: itemVenduti

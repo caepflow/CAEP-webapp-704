@@ -1,0 +1,21 @@
+id: 49e2f38e-3d3d-4285-9226-bf8c6b723676
+type: mappings
+interactions:
+- targetId: 3e61d338-ea87-4842-9147-da4ec697d30c
+  type: data
+  level: component
+- targetId: 30902899-c72e-4bdb-b6b7-566aed63c571
+  type: contracts
+  level: component
+annotations:
+- namespace: c4modeler
+  name: position
+  value:
+    02130aaa-feed-4ead-8172-5c41399cf3ca:
+      x: 140.5
+      'y': 125.5
+name: Mappings
+description: Description for NewMappings
+children:
+- id: a5c9235e-2aca-48f2-b914-a4b05d6b981d
+  type: mapping-profile

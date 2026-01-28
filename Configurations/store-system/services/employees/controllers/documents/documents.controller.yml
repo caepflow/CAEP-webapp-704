@@ -1,0 +1,20 @@
+id: 0693b4c5-7e26-40ae-b70e-69f9183f05ed
+type: controller
+interactions:
+- targetId: ec422d49-1033-4fa5-b3e6-a5d49547dea2
+  type: contracts
+  level: component
+annotations:
+- namespace: c4modeler
+  name: position
+  value:
+    72ce447b-50bd-4e3b-8f10-c4d372ac0ed3:
+      x: 140.5
+      'y': 422
+version: 1
+name: Documents
+description: Description for NewController
+namespace: Documents
+children:
+- id: 8c4c5f56-dab2-4d72-8b0d-69b221b8c4f3
+  type: operation

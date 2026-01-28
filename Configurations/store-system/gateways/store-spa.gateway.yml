@@ -1,0 +1,35 @@
+id: 8a560dc3-7c29-4625-a638-fb676d9528db
+type: gateway
+interactions:
+- targetId: 3fb76a6f-dedd-46a1-8b68-3cd5080ae2bb
+  type: service
+  level: container
+- targetId: 72ce447b-50bd-4e3b-8f10-c4d372ac0ed3
+  type: service
+  level: container
+- targetId: 02130aaa-feed-4ead-8172-5c41399cf3ca
+  type: service
+  level: container
+annotations:
+- namespace: c4modeler
+  name: position
+  value:
+    4d66abff-294c-411c-b626-633c279a46a3:
+      x: 421.5
+      'y': 377.5
+    3fb76a6f-dedd-46a1-8b68-3cd5080ae2bb:
+      x: 673.5
+      'y': 125.5
+    464b8346-cbf7-4adc-be80-0068cbbe535f:
+      x: 1024.75
+      'y': 125.5
+    72ce447b-50bd-4e3b-8f10-c4d372ac0ed3:
+      x: 1727.25
+      'y': 125.5
+    02130aaa-feed-4ead-8172-5c41399cf3ca:
+      x: 1797.5
+      'y': 125.5
+port: 10000
+proxy: envoy
+name: StoreSPA
+description: Store gateway

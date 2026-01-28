@@ -1,0 +1,35 @@
+id: 4d66abff-294c-411c-b626-633c279a46a3
+type: software-system
+annotations:
+- namespace: c4modeler
+  name: position
+  value:
+    caep-v6:
+      x: 90.5
+      'y': 284.53370786516854
+- namespace: c4modeler
+  name: boundary
+  value:
+    x: 421.5
+    'y': 733
+    width: 843
+    height: 1007
+name: StoreSystem
+description: System for managing the store
+children:
+- id: 464b8346-cbf7-4adc-be80-0068cbbe535f
+  type: web-application
+- id: 8a560dc3-7c29-4625-a638-fb676d9528db
+  type: gateway
+- id: 3fb76a6f-dedd-46a1-8b68-3cd5080ae2bb
+  type: service
+- id: 628fa5ae-fce9-4b34-a5ca-ebab65fd2453
+  type: database
+- id: 72ce447b-50bd-4e3b-8f10-c4d372ac0ed3
+  type: service
+- id: 8e53b8b7-c253-4b9d-a24c-05b07360b013
+  type: database
+- id: 02130aaa-feed-4ead-8172-5c41399cf3ca
+  type: service
+- id: 387adca7-506a-4401-affa-acd6e700983c
+  type: database

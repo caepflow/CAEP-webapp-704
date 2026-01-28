@@ -1,0 +1,51 @@
+id: c5831a78-45be-438d-9486-36f432132385
+type: dto
+annotations:
+- namespace: c4modeler
+  name: position
+  value:
+    30902899-c72e-4bdb-b6b7-566aed63c571:
+      x: 137.5
+      'y': 118
+dtoType: entity
+name: Product
+description: Description for NewDto
+auditable: true
+enableSchemaGeneration: true
+fields:
+- type: string
+  description: New Field
+  isPublic: true
+  enumerable: true
+  annotations: []
+  name: name
+- type: string
+  description: New Field
+  isPublic: true
+  enumerable: true
+  annotations: []
+  name: description
+- type: boolean
+  description: New Field
+  isPublic: true
+  enumerable: true
+  annotations: []
+  name: isInStock
+- type: integer
+  description: New Field
+  isPublic: true
+  enumerable: true
+  annotations: []
+  name: quantity
+- type: string
+  description: New Field
+  isPublic: true
+  enumerable: true
+  annotations: []
+  name: price
+- type: Category
+  description: New Field
+  isPublic: true
+  enumerable: true
+  annotations: []
+  name: category

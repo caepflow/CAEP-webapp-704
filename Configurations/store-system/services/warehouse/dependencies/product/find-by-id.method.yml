@@ -1,0 +1,21 @@
+id: c615f42a-068d-4103-90f7-5156fcf8bff8
+type: method
+annotations:
+- namespace: c4modeler
+  name: position
+  value:
+    b660ebe2-1c0e-497b-b9f7-bfc6858d1747:
+      x: 155.79191349839496
+      'y': 396.25889887340776
+mode: async
+name: findById
+description: Description for NewMethod
+parameters:
+- type: uuid
+  description: New Method Parameter
+  name: id
+  direction: in
+- type: Product
+  description: New Method Parameter
+  name: product
+  direction: retval

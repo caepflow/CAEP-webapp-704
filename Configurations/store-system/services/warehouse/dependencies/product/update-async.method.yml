@@ -1,0 +1,21 @@
+id: a8d0f2b5-b005-4d50-9365-7af8c0ba4505
+type: method
+annotations:
+- namespace: c4modeler
+  name: position
+  value:
+    b660ebe2-1c0e-497b-b9f7-bfc6858d1747:
+      x: 585.336476072869
+      'y': 387.963005153601
+mode: async
+name: updateAsync
+description: Description for NewMethod
+parameters:
+- type: Product
+  description: New Method Parameter
+  name: product
+  direction: in
+- type: boolean
+  description: New Method Parameter
+  name: operationResult
+  direction: retval
